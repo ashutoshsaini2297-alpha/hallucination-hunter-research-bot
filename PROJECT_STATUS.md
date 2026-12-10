@@ -1,8 +1,7 @@
-# Status
+# Project status
 
-Prepared as a starter on 2026-12-10.
+**Stage:** Audit protocol prepared; live claim audit pending.
 
-Project: hallucination-hunter-research-bot
-Course segment: Day 5
+Completed: claim extraction and source verification method, status definitions, risk categories and audit log.
 
-Do not describe this repository as fully tested or deployed until the corresponding work has actually been completed.
+Pending: audit an actual frozen model response and record source-level evidence. No hallucination rate or model accuracy is claimed.
