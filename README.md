@@ -1,23 +1,17 @@
-# Hallucination Hunter Research Bot
+# Hallucination Hunter: Healthcare Research Claim Auditor
 
-**Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School | Day 5
+**Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School | Day 5  
 **Author:** Ashutosh Saini
 
 ## Objective
-Search-grounded research bot that extracts claims and flags verification needs.
+Create a repeatable manual workflow to audit factual claims and citations in AI-generated healthcare research summaries.
 
-## Project status
-Starter repository prepared for the course portfolio. Complete the experiment, add genuine evidence and update this README before presenting it as finished.
+## Contents
+- `claim_audit_method.md`: claim extraction, source checking, status definitions and risk categories.
+- `claim_audit.csv`: claim-level audit log to populate with actual generated claims.
 
-## Suggested contents
-- `README.md` — project overview and reproducibility notes.
-- `prompts/` or `src/` — prompts or implementation.
-- `data/` — synthetic or public data only.
-- `results/` — actual outputs and evaluation evidence.
-- `limitations.md` — known limitations and safety considerations.
+## Demonstration workflow
+Generate a short research answer, freeze the original text, split it into atomic factual claims, open every cited source, record whether it directly supports the claim, and classify risk. Preserve unsupported and contradicted claims in the audit rather than silently editing them away.
 
-## Safety and integrity
-Use fictional or public data only. Do not upload patient identifiers, API keys or confidential hospital documents. Clearly distinguish prototype behaviour from validated results.
-
-## AI use
-Disclose the AI tools used and independently verify important outputs. Write the personal reflection after completing the work.
+## Evidence status
+The method and audit instrument are ready. No actual model output has been audited yet, so no hallucination rate or model accuracy is claimed.
